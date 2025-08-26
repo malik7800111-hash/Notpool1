@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notcoin Mini App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 id="username">Welcome!</h1>
+            <div class="balance-card">
+                <h2>Balance</h2>
+                <p><span id="balance">0</span> NOT</p>
+            </div>
+        </div>
+
+        <div class="ads-section">
+            <h3>Daily Ads</h3>
+            <p>Watch ads to earn Notcoin tokens.</p>
+            <button id="watchAdBtn">Watch Ad (Remaining: <span id="adsCount">20</span>)</button>
+        </div>
+        
+        <!-- Monetag Ad Zone -->
+        <div id="monetag-ad-container"></div>
+
+        <div class="tasks-section">
+            <h3>Tasks</h3>
+            <div id="tasks-list">
+                <!-- Tasks will be loaded here -->
+            </div>
+        </div>
+        
+        <div class="referral-section">
+            <h3>Referral System</h3>
+            <p>Invite friends and earn 10% of their earnings!</p>
+            <input type="text" id="referralLink" readonly>
+            <button id="copyRefLinkBtn">Copy Link</button>
+        </div>
+
+        <div class="withdraw-section">
+            <h3>Withdraw</h3>
+            <input type="text" id="binanceId" placeholder="Enter Binance ID">
+            <input type="number" id="withdrawAmount" placeholder="Amount to Withdraw">
+            <button id="withdrawBtn">Request Withdraw</button>
+        </div>
+    </div>
+
+    <!-- Telegram Web App SDK -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
+    
+    <!-- Monetag SDK Script -->
+    <!-- अपना Monetag SDK कोड यहाँ डालें -->
+
+    <!-- Local Script -->
+    <script src="script.js"></script>
+</body>
+</html>
